@@ -93,7 +93,7 @@
 
 ## 最近在写
 
-<!-- BLOG-POST-LIST:START -->- [机器人卡住了怎么办：局部避障的六种症状与调参顺序](https://zeng417.github.io/posts/dwb-tuning-playbook/)- [有了地图之后：机器人是怎么规划出一条能走的路的](https://zeng417.github.io/posts/nav2-path-planning/)- [先建图再导航：SLAM 是怎么让机器人「认路」的](https://zeng417.github.io/posts/slam-mapping-intro/)<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [我到底在哪：有了地图之后，机器人是怎么定位自己的](https://zeng417.github.io/posts/amcl-localization/)- [机器人卡住了怎么办：局部避障的六种症状与调参顺序](https://zeng417.github.io/posts/dwb-tuning-playbook/)- [有了地图之后：机器人是怎么规划出一条能走的路的](https://zeng417.github.io/posts/nav2-path-planning/)<!-- BLOG-POST-LIST:END -->
 
 ## 🎯 接下来
 
